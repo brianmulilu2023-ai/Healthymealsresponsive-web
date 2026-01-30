@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="home.html">Home</a>
+  <a href="menu.html">Menu</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<h2>Our Meals</h2>
+
+<div class="meal">
+  <img src="C:\HealthyMeals\assents\Mediterranean Veggie Bowls_ The Ultimate Healthy Delight.jpg" class="food-img">
+  <h3>Fruit Smoothie</h3>
+  <p>Ksh 300</p>
+
+  <div class="qty-control">
+    <button onclick="changeQty('smoothie',-1)">-</button>
+    <span id="smoothieQty">1</span>
+    <button onclick="changeQty('smoothie',1)">+</button>
+  </div>
+
+  <button onclick="addToCartWithQty('Fruit Smoothie',300,'smoothie')">Add to Cart</button>
+</div>
+
+<div class="meal">
+  <img src="C:\HealthyMeals\assents\Grilled Chicken Salad - Yummi Haus.jpg" class="food-img angled">
+  <h3>Grilled Chicken Salad</h3>
+  <p>Ksh 450</p>
+
+  <div class="qty-control">
+    <button onclick="changeQty('salad',-1)">-</button>
+    <span id="saladQty">1</span>
+    <button onclick="changeQty('salad',1)">+</button>
+  </div>
+
+  <button onclick="addToCartWithQty('Grilled Chicken Salad',450,'salad')">Add to Cart</button>
+</div>
+
+<div class="meal">
+  <img src="C:\HealthyMeals\assents\freshy fruit ..jpg" class="food-img angled">
+  <h3>Fresh Juice</h3>
+  <p>Ksh 250</p>
+
+  <div class="qty-control">
+    <button onclick="changeQty('juice',-1)">-</button>
+    <span id="juiceQty">1</span>
+    <button onclick="changeQty('juice',1)">+</button>
+  </div>
+
+  <button onclick="addToCartWithQty('Fresh Juice',250,'juice')">Add to Cart</button>
+</div>
+
+<div class="meal">
+  <img src="C:\HealthyMeals\assents\Perfectly Juicy Roasted Chicken.jpg" class="food-img angled">
+  <h3>Roast Chicken Meal</h3>
+  <p>Ksh 500</p>
+
+  <div class="qty-control">
+    <button onclick="changeQty('chicken',-1)">-</button>
+    <span id="chickenQty">1</span>
+    <button onclick="changeQty('chicken',1)">+</button>
+  </div>
+
+  <button onclick="addToCartWithQty('Roast Chicken Meal',500,'chicken')">Add to Cart</button>
+</div>
+
+<h2>Your Cart</h2>
+<div id="cartItems"></div>
+<h3 id="total"></h3>
+<button onclick="checkout()">Checkout</button>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>HealthyMeals</h3>
+      <p>Fresh • Healthy • Delicious</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Our Address</h4>
+      <p>Nairobi, Kenya</p>
+      <p>P.O Box 12345</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Contact</h4>
+      <p>Email: healthymeals@email.com</p>
+      <p>Phone: +254 798 405 726</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 HealthyMeals | ICT Manager: Mulilu Brian</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
